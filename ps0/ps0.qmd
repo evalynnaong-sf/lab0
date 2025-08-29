@@ -1,0 +1,11 @@
+    ---
+    title: "My Quarto Document"
+    format: html
+    ---
+
+    # Introduction
+
+    This is a basic Quarto document created from the terminal.
+
+    ```python
+    print("Hello from Python!")
